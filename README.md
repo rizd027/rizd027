@@ -9,7 +9,7 @@
 
 ## `> whoami`
 
-**Mochamad Alfarizd Firmansah** — Sarjana Teknik Elektro (S.T.), Universitas Trunojoyo Madura.
+**rizddf** — Sarjana Teknik Elektro (S.T.), Universitas Trunojoyo Madura.
 Saya membangun aplikasi web dan tools praktis untuk produksi, UMKM, dan kebutuhan harian:
 cepat, ringan, dan sebisa mungkin **offline-first** — tetap jalan tanpa internet, data tetap di perangkat pengguna.
 
