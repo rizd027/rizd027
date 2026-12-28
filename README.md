@@ -45,6 +45,18 @@ menerjemahkan masalah lapangan menjadi sistem yang rapi dan bisa dipakai orang n
 | [**vcreen**](https://github.com/rizd027/vcreen) | Landing page Vcreen — OCR layar multi-aksara & terjemahan overlay Android | HTML |
 | [**tobatlah**](https://github.com/rizd027/tobatlah) | Landing page Tobatlah — pendamping ibadah offline Android | HTML |
 
+## `> contribution_arcade`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizd027/rizd027/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizd027/rizd027/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/rizd027/rizd027/output/pacman-contribution-graph.svg">
+</picture>
+
+</div>
+
 ## `> principles`
 
 ```text
