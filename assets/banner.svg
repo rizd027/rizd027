@@ -20,7 +20,7 @@
   </defs>
   <rect width="1200" height="320" fill="url(#bg)"/>
   <rect width="1200" height="320" fill="url(#grid)"/>
-  <g fill="none" stroke-width="2">
+  <g fill="none" stroke-width="2" stroke-dasharray="14 10"><animate attributeName="stroke-dashoffset" from="240" to="0" dur="6s" repeatCount="indefinite"/>
     <path d="M0 70 H210 L250 110 H430" stroke="#00f0ff" stroke-opacity="0.55"/>
     <path d="M1200 60 H1010 L960 110 H820" stroke="#ff2a6d" stroke-opacity="0.55"/>
     <path d="M0 262 H170 L220 212 H390" stroke="#ff2a6d" stroke-opacity="0.45"/>
@@ -34,11 +34,13 @@
   </g>
   <text x="600" y="92" text-anchor="middle" font-family="'Courier New',monospace" font-size="21" letter-spacing="8" fill="#00f0ff">// ELECTRICAL ENGINEER × DEVELOPER</text>
   <g font-family="Arial Black,Arial,sans-serif" font-size="104" font-weight="900" text-anchor="middle" letter-spacing="10">
-    <text x="604" y="196" fill="#ff2a6d" opacity="0.65">RIZDDF</text>
-    <text x="596" y="188" fill="#00f0ff" opacity="0.65">RIZDDF</text>
-    <text x="600" y="192" fill="#f4f6ff" filter="url(#glow)">RIZDDF</text>
+    <text x="604" y="196" fill="#ff2a6d" opacity="0.65">RIZDDF<animate attributeName="x" values="604;610;600;604" dur="2.4s" repeatCount="indefinite"/></text>
+    <text x="596" y="188" fill="#00f0ff" opacity="0.65">RIZDDF<animate attributeName="x" values="596;590;600;596" dur="2.4s" repeatCount="indefinite"/></text>
+    <text x="600" y="192" fill="#f4f6ff" filter="url(#glow)">RIZDDF<animate attributeName="opacity" values="1;1;0.55;1;0.8;1" dur="4s" repeatCount="indefinite"/></text>
   </g>
   <rect x="430" y="218" width="340" height="4" fill="url(#neon)"/>
   <text x="600" y="258" text-anchor="middle" font-family="'Courier New',monospace" font-size="22" letter-spacing="3" fill="#c9d4ff">GITHUB.COM/RIZD027</text>
   <text x="600" y="290" text-anchor="middle" font-family="'Courier New',monospace" font-size="17" letter-spacing="4" fill="#8b93b8">WEB APPS · AUTOMATION · OFFLINE-FIRST TOOLS</text>
+  <rect x="0" y="-46" width="1200" height="42" fill="#00f0ff" opacity="0.10"><animate attributeName="y" from="-46" to="320" dur="5s" repeatCount="indefinite"/></rect>
+  <rect x="0" y="-4" width="1200" height="3" fill="#00f0ff" opacity="0.55"><animate attributeName="y" from="-4" to="320" dur="5s" repeatCount="indefinite"/></rect>
 </svg>
